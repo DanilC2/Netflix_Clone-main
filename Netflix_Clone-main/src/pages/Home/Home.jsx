@@ -16,9 +16,7 @@ const Home = () => {
         <div className="hero-caption">
           <img src={hero_title} alt="title image" className="caption-img" />
           <p>
-            Discovering his ties to a secret ancient order, a young man living
-            in modern Instanbul embarks on a quest to save the city from an
-            immortal enemy
+     Cillian Murphy stars as a gang leader in 1919 England and Sam Neill plays the inspector out to stop him in this BAFTA winner for Best TV Drama.
           </p>
           <div className="hero-btns">
             <button className="btn">
